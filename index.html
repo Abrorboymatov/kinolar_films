@@ -1,62 +1,50 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uz">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./main.css">
-    <title>movies</title>
+    <title>Movies App</title>
 </head>
 <body>
     
-    <div>
-            <div class="header-inner">
-                <div class="container rel">
-                      <div class="row2">
-                        <button value="top_rated" class="btns">Top kinolar</button>
-                        <button value="popular" class="btns">popular</button>
-                        <button value="upcoming" class="btns">upcoming</button>
-                      </div>
-                      <div class="fl" >
-                        <div class="row1">
-                            <input type="text" placeholder="search" id="search">
-                        </div>
-                        <div class="row1">
-                            <input type="number" placeholder="min" id="min">
-                            <input type="number" placeholder="max" id="max">
-                        </div>
-                        <div class="row1">
-                            <input type="number" placeholder="score" id="score">
-                        </div>
-                        <button class="btn" type="button">button</button>
-                      </div>
+    <header class="header-inner">
+        <div class="container">
+            <div class="row2">
+                <button value="top_rated" class="btns active">Top kinolar</button>
+                <button value="popular" class="btns">Popular</button>
+                <button value="upcoming" class="btns">Upcoming</button>
+            </div>
+            <div class="fl">
+                <div class="filter-group search-group">
+                    <input type="text" placeholder="Qidiruv..." id="search" autocomplete="off">
+                </div>
+                <div class="filter-group range-group">
+                    <input type="number" placeholder="Min reyting" id="min" min="0" max="10" step="0.1">
+                    <input type="number" placeholder="Max reyting" id="max" min="0" max="10" step="0.1">
+                </div>
+                <div class="filter-group score-group">
+                    <input type="number" placeholder="Score (masalan: 7)" id="score" min="0" max="10">
                 </div>
             </div>
-          
-       <div class="container">
-        <div class="append">
-            <!-- <div class="movie">
-                <img src="https://image.tmdb.org/t/p/w500/qRyy2UmjC5ur9bDi3kpNNRCc5nc.jpg" alt="Fast &amp; Furious Presents: Hobbs &amp; Shaw">
-   
-               <div class="movie-info">
-                   <h3>Fast &amp; Furious Presents: Hobbs &amp; Shaw</h3>
-                   <span class="orange">6.9</span>
-                </div>
-                <span class="date">2021-09-21</span> 
-                
-            </div> -->
-            
         </div>
+    </header>
+    
+    <main class="container main-content">
+        <div class="append"></div>
+        
         <div class="pn">
-            <button class="prev">prev</button>
+            <button class="prev">&laquo; Oldingi</button>
             <span class="title">1</span>
-            <button class="next">next</button>
+            <button class="next">Keyingi &raquo;</button>
         </div>
-
-       </div>
-    </div>
+    </main>
     
     <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
-    <script src="./index.js" ></script>
+    <script src="./index.js"></script>
 </body>
 </html>
